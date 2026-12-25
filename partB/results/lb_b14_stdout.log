@@ -1,0 +1,13 @@
+LB listening on 127.0.0.1:8000 algo=rr
+  backend 0 -> 127.0.0.1:9001
+  backend 1 -> 127.0.0.1:9002
+  backend 2 -> 127.0.0.1:9003
+  backend 3 -> 127.0.0.1:9004
+
+Shutting down, waiting for 0 in-flight exchange(s)...
+=== Load balancer summary ===
+backend 0 127.0.0.1:9001  forwarded=4146 (20.9014%)
+backend 1 127.0.0.1:9002  forwarded=5230 (26.3662%)
+backend 2 127.0.0.1:9003  forwarded=5230 (26.3662%)
+backend 3 127.0.0.1:9004  forwarded=5230 (26.3662%)
+total forwarded=19836

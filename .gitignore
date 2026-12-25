@@ -1,26 +1,31 @@
-# Executables
-server
-client
-
-# Object files
+# Compiled binaries
+partA/server
+partA/client
+partB/server
+partB/client
+partB/lb
 *.o
 *.obj
-
-# Dependency files
 *.d
 
-# Build directories
-build/
-bin/
+# Runtime / generated directories & files
+partA/data/
+partA/config_tmp.json
+partA/metrics.csv
+partB/data/
+partB/downloads/
+partB/pids/
+partB/cfg/
+partB/metrics.csv
+__pycache__/
+*.pyc
 
-# Runtime files
-metrics.csv
+# Assignment prompt PDF
+assignment2.pdf
 
-# Temporary/editor files
+# Temporary / editor files
 *.tmp
 *.swp
 *~
 .vscode/
 .idea/
-
-assignment2.pdf

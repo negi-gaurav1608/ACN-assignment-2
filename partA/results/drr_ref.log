@@ -1,0 +1,3263 @@
+Server config:
+  IP: 127.0.0.1
+  Port: 9000
+  Scheduling: drr
+  Quantum: 4096 bytes
+  File dir: ./data
+
+Listening on 127.0.0.1:9000
+Press Ctrl+C to stop
+
+send: Connection reset by peer
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Connection reset by peer
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Connection reset by peer
+send: Broken pipe
+send: Connection reset by peer
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Connection reset by peer
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Connection reset by peer
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Connection reset by peer
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Connection reset by peer
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Connection reset by peer
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Connection reset by peer
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Connection reset by peer
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Broken pipe
+send: Connection reset by peer
+send: Broken pipe
+send: Broken pipe
+send: Connection reset by peer
+=== Summary ===
+Completed: 1004 (GET: 492, PUT: 512)
+Total bytes: 75286599
+Wrote 1004 records to results/drr_ref.csv
+Server stopped
+ytes
+PUT ./workload/medium.txt
+Download successful: 30530 bytes
+PUT ./workload/small.txt
+Upload successful: 151940 bytes
+PUT ./workload/medium.txt
+Upload successful: 30530 bytes
+GET small.txt
+Upload successful: 30530 bytes
+PUT ./workload/medium.txt
+Upload successful: 151940 bytes
+GET large_longlines.txt
+Download successful: 30530 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/small.txt
+Response: OK 150030
+File size: 150030 bytes
+Error: failed to receive file
+GET large.txt
+Upload successful: 1065 bytes
+PUT ./workload/small.txt
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 1065 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+GET medium.txt
+Response: OK 20480
+File size: 20480 bytes
+Upload successful: 30530 bytes
+PUT ./workload/large.txt
+Download successful: 20480 bytes
+PUT ./workload/medium.txt
+Upload successful: 30530 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/medium.txt
+Upload successful: 150030 bytes
+GET large_longlines.txt
+Upload successful: 150030 bytes
+GET medium.txt
+Upload successful: 30530 bytes
+PUT ./workload/small.txt
+Upload successful: 30530 bytes
+GET medium.txt
+Response: OK 30530
+File size: 30530 bytes
+Response: OK 150030
+File size: 150030 bytes
+Response: OK 30530
+File size: 30530 bytes
+Upload successful: 1065 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+GET small.txt
+Download successful: 151940 bytes
+PUT ./workload/medium.txt
+Upload successful: 151940 bytes
+PUT ./workload/medium.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET large.txt
+Download successful: 30530 bytes
+PUT ./workload/large.txt
+Response: OK 151940
+File size: 151940 bytes
+Download successful: 30530 bytes
+PUT ./workload/medium.txt
+Upload successful: 30530 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 30530 bytes
+GET medium.txt
+Response: OK 30530
+File size: 30530 bytes
+Download successful: 30530 bytes
+PUT ./workload/large.txt
+Download successful: 150030 bytes
+GET large.txt
+Response: OK 126976
+File size: 126976 bytes
+Upload successful: 151940 bytes
+GET small.txt
+Download successful: 151940 bytes
+Response: OK 1065
+File size: 1065 bytes
+GET large_longlines.txt
+Download successful: 1065 bytes
+PUT ./workload/medium.txt
+Response: OK 135168
+File size: 135168 bytes
+Upload successful: 150030 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 30530 bytes
+PUT ./workload/medium.txt
+Upload successful: 151940 bytes
+PUT ./workload/large.txt
+Upload successful: 30530 bytes
+Upload successful: 30530 bytes
+GET large.txt
+PUT ./workload/medium.txt
+Response: OK 8192
+File size: 8192 bytes
+Download successful: 8192 bytes
+Download successful: 126976 bytes
+GET PUT ./workload/large.txtlarge_longlines.txt
+
+Download successful: 135168 bytes
+PUT ./workload/medium.txt
+Response: OK 114688
+File size: 114688 bytes
+Upload successful: 150030 bytes
+GET medium.txt
+Response: OK 24576
+File size: 24576 bytes
+Upload successful: 30530 bytes
+GET medium.txt
+Response: OK 30530
+File size: 30530 bytes
+Download successful: 24576 bytes
+PUT ./workload/medium.txt
+Download successful: 30530 bytes
+GET large.txt
+Upload successful: 151940 bytes
+PUT ./workload/medium.txt
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 30530 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 114688 bytes
+PUT ./workload/small.txt
+Upload successful: 30530 bytes
+GET large.txt
+Upload successful: 1065 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET large.txt
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 30530 bytes
+GET large.txt
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 150030 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+GET large_longlines.txt
+Download successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 150030 bytes
+PUT ./workload/large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 151940 bytes
+GET large_longlines.txt
+Response: OK 28672
+File size: 28672 bytes
+Download successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 151940 bytes
+GET large_longlines.txt
+Response: OK 40960
+File size: 40960 bytes
+Error: failed to receive file
+PUT ./workload/small.txt
+Download successful: 28672 bytes
+GET large.txt
+Error: failed to receive file
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 1065 bytes
+GET large_longlines.txt
+Response: OK 151940
+File size: 151940 bytes
+Response: OK 94208
+File size: 94208 bytes
+Upload successful: 150030 bytes
+GET large.txt
+Upload successful: 150030 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/small.txt
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 1065 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/small.txt
+Upload successful: 150030 bytes
+Upload successful: 30530 bytes
+PUT ./workload/small.txt
+GET large_longlines.txt
+Upload successful: 1065 bytes
+GET small.txt
+Upload successful: 1065 bytes
+PUT ./workload/medium.txt
+Download successful: 94208 bytes
+PUT ./workload/small.txt
+Response: OK 1065
+File size: 1065 bytes
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 1065 bytes
+PUT ./workload/small.txt
+Upload successful: 150030 bytes
+GET small.txt
+Upload successful: 1065 bytes
+PUT ./workload/large.txt
+Response: OK 1065
+File size: 1065 bytes
+Upload successful: 1065 bytes
+PUT ./workload/medium.txt
+Download successful: 1065 bytes
+GET small.txt
+Upload successful: 30530 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET large.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET large.txt
+Response: OK 45056
+File size: 45056 bytes
+Response: OK 49152
+File size: 49152 bytes
+Download successful: 45056 bytes
+Download successful: 151940 bytes
+GET large_longlines.txt
+GET large.txt
+Download successful: 49152 bytes
+PUT ./workload/large.txt
+Upload successful: 151940 bytes
+GET small.txt
+Response: OK 147456
+File size: 147456 bytes
+Download successful: 151940 bytes
+GET medium.txt
+Response: OK 150030
+File size: 150030 bytes
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/large.txt
+Response: OK 30530
+File size: 30530 bytes
+Download successful: 150030 bytes
+GET large.txt
+Response: OK 8192
+File size: 8192 bytes
+Download successful: 8192 bytes
+GET large.txt
+Response: OK 24576
+File size: 24576 bytes
+Download successful: 30530 bytes
+GET large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Upload successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 24576 bytes
+GET large_longlines.txt
+Upload successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 147456 bytes
+PUT ./workload/large.txt
+Download successful: 150030 bytes
+PUT ./workload/small.txt
+Download successful: 150030 bytes
+GET small.txt
+Response: OK 0
+File size: 0 bytes
+Download successful: 0 bytes
+GET large_longlines.txt
+Upload successful: 1065 bytes
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+GET large_longlines.txt
+Response: OK 36864
+File size: 36864 bytes
+Response: OK 53248
+File size: 53248 bytes
+Download successful: 36864 bytes
+GET medium.txt
+Download successful: 53248 bytes
+GET small.txt
+Upload successful: 150030 bytes
+PUT ./workload/small.txt
+Upload successful: 150030 bytes
+GET large_longlines.txt
+Upload successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Response: OK 30530
+File size: 30530 bytes
+Download successful: 30530 bytes
+PUT ./workload/medium.txt
+Upload successful: 1065 bytes
+Response: OK 1065
+File size: 1065 bytes
+PUT ./workload/large.txt
+Error: failed to receive file
+PUT ./workload/large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Upload successful: 30530 bytes
+PUT ./workload/large.txt
+Upload successful: 150030 bytes
+GET large_longlines.txt
+Response: OK 57344
+File size: 57344 bytes
+Upload successful: 150030 bytes
+Upload successful: 150030 bytes
+PUT ./workload/medium.txt
+GET small.txt
+Upload successful: 151940 bytes
+PUT ./workload/large.txt
+Upload successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 150030 bytes
+Download successful: 57344 bytes
+PUT ./workload/small.txt
+PUT ./workload/large.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET medium.txt
+Upload successful: 1065 bytes
+GET small.txt
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+PUT ./workload/large_longlines.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Upload successful: 30530 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 1065 bytes
+GET large_longlines.txt
+Response: OK 90112
+File size: 90112 bytes
+Upload successful: 151940 bytes
+Upload successful: 151940 bytes
+PUT ./workload/medium.txtPUT 
+./workload/large_longlines.txt
+Upload successful: 150030 bytes
+PUT ./workload/large.txt
+Upload successful: 150030 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 90112 bytes
+GET large.txt
+Upload successful: 150030 bytes
+GET large.txt
+Response: OK 32768
+File size: 32768 bytes
+Response: OK 36864
+File size: 36864 bytes
+Download successful: 36864 bytes
+GET large_longlines.txt
+Download successful: 32768 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 150030 bytes
+Response: OK 150030
+File size: 150030 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 150030 bytes
+GET large.txt
+Upload successful: 151940 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/small.txt
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 1065 bytes
+GET large.txt
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 150030 bytes
+GET small.txt
+Upload successful: 150030 bytes
+PUT ./workload/large.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 150030 bytes
+GET small.txt
+Download successful: 1065 bytes
+GET medium.txt
+Upload successful: 30530 bytes
+PUT ./workload/medium.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Response: OK 30530
+File size: 30530 bytes
+Upload successful: 30530 bytes
+GET small.txt
+Download successful: Download successful: 15194030530 bytes bytes
+
+GET medium.txt
+PUT ./workload/small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET small.txt
+Response: OK 30530
+File size: 30530 bytes
+Download successful: 151940 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Response: OK 1065
+File size: 1065 bytes
+Upload successful: 1065 bytes
+Error: failed to receive file
+GET large.txt
+GET large.txt
+Response: OK 69632
+Response: OK 73728
+File size: File size: 73728 bytes
+69632 bytes
+Download successful: 30530 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+PUT ./workload/large.txt
+Upload successful: 151940 bytes
+PUT ./workload/medium.txt
+Download successful: 73728 bytes
+PUT ./workload/small.txt
+Download successful: 69632 bytes
+PUT ./workload/small.txt
+Upload successful: 30530 bytes
+GET large_longlines.txt
+Upload successful: 150030 bytes
+PUT ./workload/large.txt
+Upload successful: 1065 bytes
+PUT ./workload/large.txt
+Upload successful: 150030 bytes
+PUT ./workload/large.txt
+Upload successful: 1065 bytes
+PUT ./workload/large.txt
+Response: OK 150030
+File size: 150030 bytes
+Upload successful: 151940 bytes
+Upload successful: 151940 bytes
+GET medium.txt
+GET large.txt
+Upload successful: 151940 bytes
+GET small.txt
+Upload successful: 151940 bytes
+Upload successful: 151940 bytes
+PUT ./workload/small.txt
+PUT ./workload/small.txt
+Response: OK 30530
+File size: 30530 bytes
+Response: OK 1065
+File size: 1065 bytes
+Response: OK 151940
+File size: 151940 bytes
+Download successful: 1065 bytes
+GET medium.txt
+Upload successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 30530 bytes
+GET medium.txt
+Download successful: 150030 bytes
+PUT ./workload/medium.txt
+Upload successful: 1065 bytes
+Response: OK 30530
+File size: 30530 bytes
+GET large_longlines.txt
+Response: OK 30530
+File size: 30530 bytes
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 30530 bytes
+GET large_longlines.txt
+Download successful: 30530 bytes
+GET large.txt
+Response: OK 151940
+File size: 151940 bytes
+Response: OK 61440
+File size: 61440 bytes
+Upload successful: 30530 bytes
+GET large.txt
+Download successful: 61440 bytes
+GET large.txt
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 150030 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+GET large.txt
+Response: OK 151940
+File size: 151940 bytes
+Download successful: 151940 bytes
+GET medium.txt
+Upload successful: 150030 bytes
+GET medium.txt
+Response: OK 30530
+File size: 30530 bytes
+Response: OK 30530
+File size: 30530 bytes
+Response: OK 151940
+File size: 151940 bytes
+Download successful: 30530 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 30530 bytes
+PUT ./workload/large.txt
+Download successful: 151940 bytes
+PUT ./workload/medium.txt
+Upload successful: 30530 bytes
+PUT ./workload/medium.txt
+Download successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 30530 bytes
+GET large.txt
+Download successful: 151940 bytes
+GET large.txt
+Response: OK 94208
+File size: 94208 bytes
+Response: OK 98304
+File size: 98304 bytes
+Upload successful: 150030 bytes
+PUT ./workload/large.txt
+Upload successful: 151940 bytes
+PUT ./workload/large.txt
+Download successful: 151940 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+PUT ./workload/large.txt
+Download successful: 94208 bytes
+PUT ./workload/medium.txt
+Upload successful: 150030 bytes
+PUT ./workload/large.txt
+Download successful: 98304 bytes
+PUT ./workload/large.txt
+Upload successful: 151940 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+GET large.txt
+Upload successful: 151940 bytes
+GET small.txt
+Response: OK 151940
+File size: 151940 bytes
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 151940 bytes
+GET large.txt
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 151940 bytes
+GET large_longlines.txt
+Response: OK 49152
+File size: 49152 bytes
+Download successful: 49152 bytes
+GET large_longlines.txt
+Response: OK 110592
+File size: 110592 bytes
+Download successful: 151940 bytes
+GET large.txt
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 150030 bytes
+GET large.txt
+Upload successful: 30530 bytes
+GET medium.txt
+Response: OK 151940
+File size: 151940 bytes
+Response: OK 30530
+File size: 30530 bytes
+Upload successful: 150030 bytes
+PUT ./workload/small.txt
+Upload successful: 30530 bytes
+PUT ./workload/large.txt
+Upload successful: 1065 bytes
+PUT ./workload/small.txt
+Download successful: 151940 bytes
+GET large.txt
+Download successful: 30530 bytes
+Download successful: 110592 bytes
+GET small.txt
+PUT ./workload/large_longlines.txt
+Upload successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 151940 bytes
+GET large_longlines.txt
+Response: OK 1065
+File size: Response: 1065 bytes
+OK 151940
+File size: 151940 bytes
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 1065 bytes
+PUT ./workload/medium.txt
+Error: failed to receive file
+GET small.txt
+Download successful: 151940 bytes
+GET large_longlines.txt
+Upload successful: 150030 bytes
+Upload successful: 150030 bytes
+PUT ./workload/large.txt
+Response: OK 1065
+File size: 1065 bytes
+Upload successful: 30530 bytes
+PUT ./workload/medium.txt
+PUT ./workload/large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 1065 bytes
+GET medium.txt
+Download successful: 151940 bytes
+PUT ./workload/large.txt
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+PUT ./workload/medium.txt
+Download successful: 151940 bytes
+GET medium.txt
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+PUT ./workload/small.txt
+Upload successful: 151940 bytes
+GET large.txt
+Download successful: 150030 bytes
+Upload successful: 150030 bytes
+GET medium.txt
+GET large.txt
+Upload successful: 1065 bytes
+GET small.txt
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+GET large_longlines.txt
+Response: OK 151940
+File size: 151940 bytes
+Response: OK 151940
+File size: 151940 bytes
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET medium.txt
+Response: OK 150030
+File size: 150030 bytes
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+PUT ./workload/medium.txt
+Upload successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 30530 bytes
+GET medium.txt
+Response: OK 30530
+File size: 30530 bytes
+Download successful: 30530 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 30530 bytes
+Upload successful: 30530 bytes
+GET small.txt
+GET large.txt
+Upload successful: 150030 bytes
+PUT ./workload/large.txt
+Upload successful: 150030 bytes
+PUT ./workload/small.txt
+Download successful: 150030 bytes
+GET large.txt
+Download successful: 151940 bytes
+GET large.txt
+Response: OK 151940
+File size: 151940 bytes
+Response: OK 1065
+File size: 1065 bytes
+Upload successful: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/small.txt
+PUT ./workload/large_longlines.txt
+Response: OK 151940
+File size: 151940 bytes
+Response: OK 151940
+File size: 151940 bytes
+Error: failed to receive file
+Upload successful: 1065 bytes
+GET large.txt
+GET large_longlines.txt
+Download successful: 151940 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET large.txt
+Response: OK 57344
+File size: 57344 bytes
+Response: OK 32768
+File size: 32768 bytes
+Response: OK 73728
+File size: 73728 bytes
+Download successful: 32768 bytes
+PUT ./workload/small.txt
+Upload successful: 30530 bytes
+GET large.txt
+Upload successful: 1065 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+PUT ./workload/large.txt
+Response: OK 131072
+File size: 131072 bytes
+Upload successful: 151940 bytes
+GET large_longlines.txt
+Upload successful: 150030 bytes
+PUT ./workload/large.txt
+Download successful: 57344 bytes
+PUT ./workload/large.txt
+Response: OK 135168
+File size: 135168 bytes
+Error: failed to receive file
+PUT ./workload/medium.txt
+Download successful: 151940 bytes
+PUT ./workload/small.txt
+Download successful: 73728 bytes
+GET medium.txt
+Upload successful: 1065 bytes
+PUT ./workload/small.txt
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+PUT ./workload/medium.txt
+Upload successful: 151940 bytes
+GET medium.txt
+Upload successful: 151940 bytes
+Upload successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+PUT ./workload/large_longlines.txt
+Download successful: 135168 bytes
+PUT ./workload/medium.txt
+Upload successful: 1065 bytes
+PUT ./workload/medium.txt
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+PUT ./workload/medium.txt
+Download successful: 131072 bytes
+GET medium.txt
+Upload successful: 30530 bytes
+GET medium.txt
+Upload successful: 30530 bytes
+PUT ./workload/small.txt
+Response: OK 30530
+File size: 30530 bytes
+Response: OK 30530
+File size: 30530 bytes
+Upload successful: 1065 bytes
+PUT ./workload/large.txt
+Upload successful: 30530 bytes
+GET small.txt
+Upload successful: 30530 bytes
+PUT ./workload/large.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 30530 bytes
+PUT ./workload/small.txt
+Download successful: 30530 bytes
+GET medium.txt
+Upload successful: 30530 bytes
+PUT ./workload/small.txt
+Upload successful: 150030 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 150030 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+PUT ./workload/large.txt
+Upload successful: 1065 bytes
+GET medium.txt
+Upload successful: 151940 bytes
+PUT ./workload/medium.txt
+Upload successful: 151940 bytes
+Response: OK 30530
+File size: 30530 bytes
+PUT ./workload/small.txt
+Upload successful: 150030 bytes
+Response: OK 30530
+File size: 30530 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 1065 bytes
+GET medium.txt
+Upload successful: 1065 bytes
+GET small.txt
+Response: OK 4096
+File size: 4096 bytes
+Error: failed to receive file
+Upload successful: 150030 bytes
+GET medium.txt
+Upload successful: 150030 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 151940 bytes
+GET medium.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET large.txt
+Download successful: 30530 bytes
+GET medium.txt
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+GET small.txt
+PUT ./workload/large_longlines.txt
+Download successful: 4096 bytes
+PUT ./workload/medium.txt
+Response: OK 4096
+File size: 4096 bytes
+Response: OK 4096
+File size: 4096 bytes
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 4096 bytes
+GET large.txt
+Response: OK 151940
+File size: 151940 bytes
+Download successful: 4096 bytes
+GET large_longlines.txt
+Download successful: 1065 bytes
+GET large_longlines.txt
+Response: OK 12288
+File size: 12288 bytes
+Download successful: 12288 bytes
+PUT ./workload/large.txt
+Response: OK 16384
+File size: 16384 bytes
+Response: OK 151940
+File size: 151940 bytes
+Download successful: 16384 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+PUT ./workload/medium.txt
+Upload successful: 150030 bytes
+Upload successful: 150030 bytes
+PUT ./workload/large.txt
+GET large.txt
+Response: OK 126976
+File size: 126976 bytes
+Error: failed to receive file
+PUT ./workload/large_longlines.txt
+Download successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 151940 bytes
+GET medium.txt
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+GET large_longlines.txt
+Response: OK 61440
+File size: 61440 bytes
+Download successful: 61440 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 151940 bytes
+PUT ./workload/small.txt
+Upload successful: 150030 bytes
+GET small.txt
+Upload successful: 1065 bytes
+PUT ./workload/medium.txt
+Upload successful: 150030 bytes
+PUT ./workload/small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/large.txt
+Upload successful: 1065 bytes
+GET small.txt
+Upload successful: 150030 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+Response: OK 1065
+File size: 1065 bytes
+GET large.txt
+Download successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Response: OK 20480
+File size: 20480 bytes
+Upload successful: 30530 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 20480 bytes
+GET large_longlines.txt
+Upload successful: 30530 bytes
+PUT ./workload/large.txt
+Response: OK 81920
+File size: 81920 bytes
+Upload successful: 150030 bytes
+GET large.txt
+Upload successful: 151940 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Response: OK 151552
+File size: 151552 bytes
+Download successful: 1065 bytes
+PUT ./workload/small.txt
+Upload successful: 150030 bytes
+Upload successful: 1065 bytes
+PUT ./workload/small.txt
+PUT ./workload/medium.txt
+Download successful: 81920 bytes
+PUT ./workload/small.txt
+Upload successful: 150030 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+GET large_longlines.txt
+Upload successful: 1065 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+PUT ./workload/large.txt
+Response: OK 150030
+File size: 150030 bytes
+Upload successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 30530 bytes
+GET medium.txt
+Response: OK 30530
+File size: 30530 bytes
+Upload successful: 151940 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET large.txt
+Response: OK 151940
+File size: 151940 bytes
+Download successful: 30530 bytes
+GET large_longlines.txt
+Response: OK 90112
+File size: 90112 bytes
+Upload successful: 150030 bytes
+GET large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 150030 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 151940 bytes
+GET large_longlines.txt
+Download successful: 151552 bytes
+PUT ./workload/large.txt
+Download successful: 150030 bytes
+GET large.txt
+Download successful: 90112 bytes
+PUT ./workload/medium.txt
+Download successful: 151940 bytes
+Response: OK 0
+File size: 0 bytes
+Download successful: 0 bytes
+PUT ./workload/large_longlines.txt
+GET large.txt
+Response: OK 57344
+File size: 57344 bytes
+Response: OK 65536
+File size: 65536 bytes
+Upload successful: 30530 bytes
+GET small.txt
+Download successful: 57344 bytes
+PUT ./workload/medium.txt
+Download successful: 65536 bytes
+Upload successful: 151940 bytes
+GET small.txt
+GET large_longlines.txt
+Upload successful: 150030 bytes
+PUT ./workload/medium.txt
+Response: OK 1065
+File size: 1065 bytes
+Upload successful: 150030 bytes
+Download successful: 1065 bytes
+Response: OK 1065
+File size: 1065 bytes
+GET large.txt
+GET large.txt
+Download successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 150030 bytes
+PUT ./workload/large.txt
+Response: OK 151940
+File size: 151940 bytes
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 30530 bytes
+GET medium.txt
+Response: OK 30530
+File size: 30530 bytes
+Download successful: 30530 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 30530 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 150030 bytes
+PUT ./workload/medium.txt
+Upload successful: 151940 bytes
+PUT ./workload/medium.txt
+Download successful: 151940 bytes
+PUT ./workload/large.txt
+Download successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 30530 bytes
+PUT ./workload/large.txt
+Upload successful: 150030 bytes
+GET medium.txt
+Response: OK 30530
+File size: 30530 bytes
+Upload successful: 30530 bytes
+GET large_longlines.txt
+Download successful: 30530 bytes
+PUT ./workload/small.txt
+Upload successful: 150030 bytes
+GET medium.txt
+Upload successful: 1065 bytes
+PUT ./workload/small.txt
+Response: OK 150030
+File size: 150030 bytes
+Response: OK 30530
+File size: 30530 bytes
+Upload successful: 1065 bytes
+GET large_longlines.txt
+Upload successful: 151940 bytes
+PUT ./workload/medium.txt
+Upload successful: 150030 bytes
+PUT ./workload/large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 30530 bytes
+Upload successful: 151940 bytes
+PUT ./workload/medium.txt
+GET large.txt
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 30530 bytes
+PUT ./workload/large.txt
+Upload successful: 30530 bytes
+GET large_longlines.txt
+Response: OK 106496
+File size: 106496 bytes
+Download successful: 150030 bytes
+GET medium.txt
+Response: OK 30530
+File size: 30530 bytes
+Download successful: 150030 bytes
+GET medium.txt
+Response: OK 30530
+File size: 30530 bytes
+Upload successful: 150030 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET large_longlines.txt
+Download successful: 30530 bytes
+PUT ./workload/large.txt
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 30530 bytes
+PUT ./workload/large.txt
+Upload successful: 151940 bytes
+PUT ./workload/large.txt
+Download successful: 151940 bytes
+Download successful: 106496 bytes
+GET medium.txt
+PUT ./workload/large.txt
+Response: OK 30530
+File size: 30530 bytes
+Download successful: 150030 bytes
+GET small.txt
+Upload successful: 151940 bytes
+PUT ./workload/small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+GET medium.txt
+Upload successful: 1065 bytes
+GET large_longlines.txt
+Response: OK 30530
+File size: 30530 bytes
+Upload successful: 151940 bytes
+GET large.txt
+Download successful: 30530 bytes
+PUT ./workload/large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 151940 bytes
+PUT ./workload/medium.txt
+Upload successful: 151940 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+GET large.txt
+Download successful: 150030 bytes
+PUT ./workload/small.txt
+Response: OK 151940
+Upload successful: File size: 30530 bytes
+151940 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 30530 bytes
+PUT ./workload/large.txt
+Upload successful: 150030 bytes
+PUT ./workload/small.txt
+Upload successful: 30530 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+GET large.txt
+Upload successful: 1065 bytes
+PUT ./workload/large.txt
+Upload successful: 1065 bytes
+GET medium.txt
+Response: OK 12288
+File size: 12288 bytes
+Response: OK 30530
+File size: 30530 bytes
+Download successful: 12288 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+GET large.txt
+Response: OK 49152
+File size: 49152 bytes
+Download successful: 30530 bytes
+PUT ./workload/medium.txt
+Download successful: 49152 bytes
+GET large.txt
+Download successful: 151940 bytes
+PUT ./workload/large.txt
+Upload successful: 150030 bytes
+GET large.txt
+Response: OK 151552
+File size: 151552 bytes
+Upload successful: 151940 bytes
+PUT ./workload/medium.txt
+Error: failed to receive fileResponse: OK 4096
+File size: 4096 bytes
+
+Upload successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+PUT ./workload/medium.txt
+Download successful: 4096 bytes
+GET large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Error: failed to receive file
+PUT ./workload/large_longlines.txt
+Download successful: 151940 bytes
+GET medium.txt
+Upload successful: 30530 bytes
+GET large.txt
+Response: OK 30530
+File size: 30530 bytes
+Response: OK 151940
+File size: 151940 bytes
+Download successful: 30530 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+GET large_longlines.txt
+Response: OK 90112
+File size: 90112 bytes
+Upload successful: 151940 bytes
+PUT ./workload/large.txt
+Upload successful: 150030 bytes
+GET small.txt
+Upload successful: 150030 bytes
+GET large.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET large_longlines.txt
+Upload successful: 30530 bytes
+GET large.txt
+Upload successful: 30530 bytes
+Response: OK 40960
+File size: 40960 bytes
+Upload successful: 30530 bytes
+PUT ./workload/medium.txt
+GET large_longlines.txt
+Download successful: 90112 bytes
+PUT ./workload/medium.txt
+Response: OK 98304
+File size: 98304 bytes
+Response: OK 150030
+File size: 150030 bytes
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 151940 bytes
+GET large.txt
+Download successful: 40960 bytes
+GET medium.txt
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+Response: OK 147456
+File size: 147456 bytes
+GET small.txt
+Upload successful: 151940 bytes
+GET medium.txt
+Response: OK 1065
+File size: 1065 bytes
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 1065 bytes
+PUT ./workload/large.txt
+Download successful: 4096 bytes
+GET large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 150030 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 150030 bytes
+PUT ./workload/medium.txt
+Download successful: 98304 bytes
+GET medium.txt
+Download successful: 150030 bytes
+GET large.txt
+Upload successful: 151940 bytes
+PUT ./workload/large.txt
+Response: OK 151552
+File size: 151552 bytes
+Response: OK 0
+File size: 0 bytes
+Download successful: 0 bytes
+GET large_longlines.txt
+Response: OK 20480
+File size: 20480 bytes
+Download successful: 147456 bytes
+PUT ./workload/large.txt
+Download successful: 20480 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 150030 bytes
+GET medium.txt
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+GET small.txt
+Download successful: 151552 bytes
+PUT ./workload/large.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET large_longlines.txt
+Upload successful: 151940 bytes
+PUT ./workload/small.txt
+Response: OK 150030
+File size: 150030 bytes
+Upload successful: 1065 bytes
+GET small.txt
+Upload successful: 151940 bytes
+GET large.txt
+Upload successful: 150030 bytes
+Response: OK 1065
+File size: 1065 bytes
+GET large_longlines.txt
+Download successful: 1065 bytes
+GET large.txt
+Response: OK 151940
+File size: 151940 bytes
+Response: OK 150030
+File size: 150030 bytes
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 151940 bytes
+PUT ./workload/small.txt
+Download successful: 150030 bytes
+GET small.txt
+Upload successful: 1065 bytes
+PUT ./workload/large.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/small.txt
+Download successful: 150030 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 1065 bytes
+PUT ./workload/small.txt
+Download successful: 151940 bytes
+Download successful: 151940 bytes
+GET large_longlines.txt
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+GET large_longlines.txt
+Response: OK 4096
+File size: 4096 bytes
+Upload successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 4096 bytes
+PUT ./workload/small.txt
+Response: OK 12288
+File size: 12288 bytes
+Upload successful: 30530 bytes
+Upload successful: 30530 bytes
+GET large.txt
+GET large_longlines.txt
+Download successful: 12288 bytes
+GET medium.txt
+Upload successful: 1065 bytes
+GET medium.txt
+Response: OK 73728
+File size: 73728 bytes
+Response: OK 30530
+File size: 30530 bytes
+Response: OK 30530
+File size: 30530 bytes
+Response: OK 114688
+File size: 114688 bytes
+Upload successful: 151940 bytes
+GET large_longlines.txt
+Upload successful: 150030 bytes
+PUT ./workload/small.txt
+Response: OK 131072
+File size: 131072 bytes
+Upload successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 150030 bytes
+GET large.txt
+Download successful: 30530 bytes
+Download successful: 30530 bytes
+Download successful: 73728 bytes
+GET large.txt
+GET medium.txt
+PUT ./workload/large.txt
+Response: OK 0
+File size: 0 bytes
+Download successful: 0 bytes
+PUT ./workload/small.txt
+Response: OK 151940
+File size: 151940 bytes
+Error: failed to receive file
+Upload successful: 1065 bytes
+GET medium.txt
+GET small.txt
+Download successful: 131072 bytes
+GET medium.txt
+Response: OK 1065
+File size: 1065 bytes
+Response: OK 30530
+File size: 30530 bytes
+Response: OK 30530
+File size: 30530 bytes
+Download successful: 30530 bytes
+GET large.txt
+Download successful: 1065 bytes
+GET large.txt
+Response: OK 30530
+File size: 30530 bytes
+Response: OK 90112
+File size: 90112 bytes
+Response: OK 94208
+File size: 94208 bytes
+Download successful: 30530 bytes
+Upload successful: 30530 bytes
+Upload successful: 150030 bytes
+GET large_longlines.txt
+Upload successful: 151940 bytes
+GET small.txt
+GET medium.txt
+Download successful: 30530 bytes
+PUT ./workload/large.txt
+Download successful: 114688 bytes
+GET large_longlines.txt
+PUT ./workload/medium.txt
+Response: OK 150030
+File size: 150030 bytes
+Response: OK 30530
+File size: 30530 bytes
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/medium.txt
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 94208 bytes
+GET large.txt
+Download successful: 90112 bytes
+GET small.txt
+Response: OK 36864
+File size: 36864 bytes
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET medium.txt
+Download successful: 30530 bytes
+GET small.txt
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+GET large_longlines.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET medium.txt
+Response: OK 150030
+File size: 150030 bytes
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+GET large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 36864 bytes
+GET medium.txt
+Response: OK 4096
+File size: 4096 bytes
+Upload successful: 151940 bytes
+PUT ./workload/medium.txt
+Download successful: 4096 bytes
+GET large.txt
+Download successful: 150030 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 150030 bytes
+GET large.txt
+Download successful: 150030 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 150030 bytes
+PUT ./workload/large_longlines.txt
+Response: OK 151940
+File size: 151940 bytes
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 150030 bytes
+PUT ./workload/medium.txt
+Upload successful: 150030 bytes
+GET large.txt
+Upload successful: 150030 bytes
+PUT ./workload/large.txt
+Download successful: 151940 bytes
+Download successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+GET small.txt
+Response: OK 151940
+File size: 151940 bytes
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/small.txt
+Upload successful: 30530 bytes
+PUT ./workload/large.txt
+Upload successful: 30530 bytes
+PUT ./workload/medium.txt
+Upload successful: 1065 bytes
+PUT ./workload/medium.txt
+Upload successful: 30530 bytes
+GET medium.txt
+Response: OK 30530
+File size: 30530 bytes
+Download successful: 30530 bytes
+PUT ./workload/medium.txt
+Upload successful: 30530 bytes
+PUT ./workload/small.txt
+Upload successful: 150030 bytes
+PUT ./workload/small.txt
+Upload successful: 151940 bytes
+PUT ./workload/large.txt
+Upload successful: 1065 bytes
+GET small.txt
+Upload successful: 1065 bytes
+PUT ./workload/small.txt
+Upload successful: 151940 bytes
+PUT ./workload/large.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 1065 bytes
+Download successful: 151940 bytes
+GET medium.txt
+GET large_longlines.txt
+Response: OK 30530
+File size: 30530 bytes
+Response: OK 150030
+File size: 150030 bytes
+Error: failed to receive file
+GET large_longlines.txt
+Response: OK 8192
+File size: 8192 bytes
+Download successful: 8192 bytes
+PUT ./workload/small.txt
+Download successful: 30530 bytes
+GET large.txt
+Upload successful: 1065 bytes
+PUT ./workload/large.txt
+Response: OK 36864
+File size: 36864 bytes
+Download successful: 36864 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 151940 bytes
+GET small.txt
+Upload successful: 150030 bytes
+PUT ./workload/medium.txt
+Upload successful: 151940 bytes
+GET large.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET large_longlines.txt
+Response: OK 151940
+File size: 151940 bytes
+Response: OK 150030
+File size: 150030 bytes
+Upload successful: 30530 bytes
+PUT ./workload/small.txt
+Upload successful: 30530 bytes
+GET small.txt
+Upload successful: 151940 bytes
+PUT ./workload/small.txt
+Response: OK 1065
+File size: 1065 bytes
+Upload successful: 1065 bytes
+Error: failed to receive file
+PUT ./workload/medium.txt
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Upload successful: 1065 bytes
+GET medium.txt
+Download successful: 1065 bytes
+PUT ./workload/medium.txt
+Response: OK 0
+File size: 0 bytes
+Download successful: 0 bytes
+GET large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Upload successful: 30530 bytes
+GET medium.txt
+Upload successful: 150030 bytes
+GET large_longlines.txt
+Response: OK 30530
+File size: 30530 bytes
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 30530 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+GET medium.txt
+Response: OK 30530
+File size: 30530 bytes
+Download successful: 150030 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET large.txt
+Download successful: 30530 bytes
+GET small.txt
+Download successful: 151940 bytes
+PUT ./workload/large.txt
+Response: OK 151940
+File size: 151940 bytes
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 150030 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 150030 bytes
+PUT ./workload/medium.txt
+Upload successful: 30530 bytes
+PUT ./workload/large.txt
+Upload successful: 30530 bytes
+Upload successful: GET 30530 bytes
+large.txt
+PUT ./workload/large.txt
+Upload successful: 151940 bytes
+GET medium.txt
+Download successful: 150030 bytes
+Response: OK 151940
+File size: 151940 bytes
+PUT ./workload/medium.txt
+Response: OK 30530
+File size: 30530 bytes
+Upload successful: 150030 bytes
+GET large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 30530 bytes
+GET small.txt
+Error: failed to receive file
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+GET small.txt
+Download successful: 151940 bytes
+PUT ./workload/medium.txt
+Upload successful: 151940 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/medium.txt
+Upload successful: 151940 bytes
+PUT ./workload/large.txt
+Download successful: 150030 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET medium.txt
+Response: OK 24576
+File size: 24576 bytes
+Upload successful: 30530 bytes
+PUT ./workload/large.txt
+Download successful: 24576 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/medium.txt
+Upload successful: 150030 bytes
+PUT ./workload/medium.txt
+Upload successful: 30530 bytes
+GET large_longlines.txt
+Upload successful: 150030 bytes
+PUT ./workload/large.txt
+Response: OK 150030
+File size: 150030 bytes
+Upload successful: 30530 bytes
+Upload successful: 30530 bytes
+GET small.txt
+Upload successful: 151940 bytes
+PUT ./workload/medium.txt
+PUT ./workload/medium.txt
+Upload successful: 151940 bytes
+PUT ./workload/large.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET medium.txt
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+GET small.txt
+Upload successful: 30530 bytes
+PUT ./workload/large.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET large.txt
+Response: OK 102400
+File size: 102400 bytes
+Upload successful: 30530 bytes
+PUT ./workload/small.txt
+Upload successful: 151940 bytes
+PUT ./workload/large.txt
+Upload successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 150030 bytes
+PUT ./workload/large.txt
+Upload successful: 151940 bytes
+GET small.txt
+Upload successful: 151940 bytes
+Download successful: 102400 bytes
+GET large_longlines.txt
+PUT ./workload/medium.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/small.txt
+Response: OK 61440
+File size: 61440 bytes
+Upload successful: 1065 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET large.txt
+Upload successful: 30530 bytes
+GET large.txt
+Response: OK 126976
+File size: 126976 bytes
+Response: OK 139264
+File size: 139264 bytes
+Download successful: 61440 bytes
+GET large.txt
+Upload successful: 151940 bytes
+PUT ./workload/small.txt
+Upload successful: 150030 bytes
+GET large.txt
+Upload successful: 1065 bytes
+PUT ./workload/small.txt
+Response: OK 151552
+File size: 151552 bytes
+Upload successful: 1065 bytes
+PUT ./workload/large.txt
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 30530 bytes
+GET large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Upload successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 126976 bytes
+PUT ./workload/medium.txt
+Upload successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 139264 bytes
+GET large.txt
+Download successful: 150030 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Response: OK 151940
+File size: 151940 bytes
+Download successful: 1065 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+GET large.txt
+Download successful: 151552 bytes
+PUT ./workload/large.txt
+Upload successful: 150030 bytes
+Response: OK 151940
+File size: 151940 bytes
+GET large.txt
+Download successful: 151940 bytes
+GET large_longlines.txt
+Response: OK 151940
+File size: 151940 bytes
+Response: OK 150030
+File size: 150030 bytes
+Upload successful: 150030 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET medium.txt
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+PUT ./workload/large.txt
+Error: failed to receive file
+PUT ./workload/large.txt
+Upload successful: 151940 bytes
+PUT ./workload/large.txt
+Download successful: 151940 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/large.txt
+Download successful: 150030 bytes
+Download successful: 151940 bytes
+PUT ./workload/small.txt
+GET small.txt
+Upload successful: 1065 bytes
+GET medium.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/medium.txt
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 151940 bytes
+GET medium.txt
+Upload successful: 151940 bytes
+GET medium.txt
+Upload successful: 151940 bytes
+GET large.txt
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+PUT ./workload/large_longlines.txt
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Response: OK 151940
+File size: 151940 bytes
+Download successful: 1065 bytes
+GET large.txt
+Upload successful: 30530 bytes
+PUT ./workload/large_longlines.txt
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 151940 bytes
+PUT ./workload/medium.txt
+Upload successful: 150030 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 150030 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 150030 bytes
+GET large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 151940 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET large.txt
+Upload successful: 30530 bytes
+GET small.txt
+Response: OK 151940
+File size: 151940 bytes
+Error: failed to receive file
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/medium.txt
+Upload successful: 150030 bytes
+PUT ./workload/large.txt
+GET large_longlines.txt
+Upload successful: 150030 bytes
+PUT ./workload/large.txt
+Upload successful: 150030 bytes
+GET large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 151940 bytes
+GET large_longlines.txt
+Upload successful: 151940 bytes
+PUT ./workload/medium.txt
+Upload successful: 151940 bytes
+PUT ./workload/medium.txt
+Download successful: 150030 bytes
+GET large_longlines.txt
+Download successful: 150030 bytes
+GET small.txt
+Response: OK 150030
+File size: 150030 bytes
+Response: OK 150030
+File size: 150030 bytes
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/large.txt
+Upload successful: 30530 bytes
+PUT ./workload/medium.txt
+Upload successful: 30530 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+GET large_longlines.txt
+Upload successful: 30530 bytes
+PUT ./workload/large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 150030 bytes
+GET large_longlines.txt
+Download successful: 150030 bytes
+Upload successful: 151940 bytes
+GET large.txt
+GET large_longlines.txt
+Response: OK 131072
+File size: 131072 bytes
+Response: OK 151940
+File size: 151940 bytes
+Response: OK 135168
+File size: 135168 bytes
+Upload successful: 150030 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 150030 bytes
+GET large_longlines.txt
+Response: OK 0
+File size: 0 bytes
+Download successful: 0 bytes
+GET medium.txt
+Response: OK 30530
+File size: 30530 bytes
+Download successful: 30530 bytes
+GET large_longlines.txt
+Response: OK 61440
+File size: 61440 bytes
+Upload successful: 30530 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+GET large.txt
+Response: OK 151940
+File size: 151940 bytes
+Download successful: 135168 bytes
+GET large.txt
+Download successful: 131072 bytes
+PUT ./workload/medium.txt
+Download successful: 61440 bytes
+PUT ./workload/large_longlines.txt
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 150030 bytes
+GET medium.txt
+Response: OK 28672
+File size: 28672 bytes
+Upload successful: 30530 bytes
+PUT ./workload/large.txt
+Download successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 28672 bytes
+PUT ./workload/medium.txt
+Upload successful: 30530 bytes
+GET large.txt
+Response: OK 86016
+File size: 86016 bytes
+Upload successful: 150030 bytes
+GET large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 151940 bytes
+GET medium.txt
+Upload successful: 151940 bytes
+GET large.txt
+Response: OK 30530
+File size: 30530 bytes
+Upload successful: 150030 bytes
+PUT ./workload/medium.txt
+Response: OK 151940
+File size: 151940 bytes
+Download successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 86016 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 30530 bytes
+GET large_longlines.txt
+Response: OK 53248
+File size: 53248 bytes
+Download successful: 150030 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+PUT ./workload/large.txt
+Download successful: 53248 bytes
+PUT ./workload/medium.txt
+Download successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 30530 bytes
+Upload successful: 30530 bytes
+GET medium.txt
+GET small.txt
+Upload successful: 150030 bytes
+PUT ./workload/large.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/large.txt
+Response: OK 30530
+File size: 30530 bytes
+Upload successful: 150030 bytes
+PUT ./workload/large.txt
+Upload successful: 151940 bytes
+GET large_longlines.txt
+Download successful: 30530 bytes
+Upload successful: 150030 bytes
+PUT ./workload/large_longlines.txt
+GET large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Response: OK 150030
+File size: 150030 bytes
+Upload successful: 151940 bytes
+Error: failed to receive file
+GET large_longlines.txt
+GET small.txt
+Upload successful: 151940 bytes
+GET small.txt
+Upload successful: 151940 bytes
+PUT ./workload/large.txt
+Response: OK 1065
+File size: 1065 bytes
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/small.txt
+Response: OK 77824
+File size: 77824 bytes
+Download successful: 1065 bytes
+GET large_longlines.txt
+Upload successful: 1065 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET large_longlines.txt
+Download successful: 150030 bytes
+Upload successful: 150030 bytes
+PUT ./workload/large.txt
+GET medium.txt
+Response: OK 147456
+File size: 147456 bytes
+Response: OK 30530
+File size: 30530 bytes
+Download successful: 77824 bytes
+PUT ./workload/large.txt
+Response: OK 106496
+File size: 106496 bytes
+Upload successful: 151940 bytes
+GET large_longlines.txt
+Upload successful: 151940 bytes
+GET large_longlines.txt
+Download successful: 106496 bytes
+GET small.txt
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 147456 bytes
+GET medium.txt
+Response: OK 150030
+File size: 150030 bytes
+Download successful: 30530 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Response: OK 0
+File size: 0 bytes
+Download successful: 0 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 30530 bytes
+PUT ./workload/medium.txt
+Download successful: 150030 bytes
+PUT ./workload/small.txt
+Response: OK 30530
+File size: 30530 bytes
+Upload successful: 151940 bytes
+PUT ./workload/medium.txt
+Download successful: 150030 bytes
+PUT ./workload/large.txt
+Upload successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 30530 bytes
+GET medium.txt
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+GET small.txt
+Upload successful: 150030 bytes
+GET large.txt
+Response: OK 1065
+Upload successful: 150030 bytes
+GET large.txt
+Upload successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 30530 bytes
+GET large_longlines.txt
+Response: OK 151940
+File size: 151940 bytes
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 150030 bytes
+Response: OK 0
+GET File size: medium.txt
+0 bytes
+Download successful: 0 bytes
+GET large.txt
+Response: OK 30530
+File size: 30530 bytes
+Response: OK 151940
+File size: 151940 bytes
+Download successful: 30530 bytes
+PUT ./workload/small.txt
+Upload successful: 1065 bytes
+PUT ./workload/large.txt
+Upload successful: 150030 bytes
+GET small.txt
+Upload successful: 150030 bytes
+GET small.txt
+Download successful: 151940 bytes
+Download successful: 151940 bytes
+PUT ./workload/large.txt
+GET small.txt
+Upload successful: 151940 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+Download successful: 1065 bytes
+GET small.txt
+GET large.txt
+Response: OK 1065
+Response: OK 0
+File size: File size: 0 bytes
+1065 bytes
+Download successful: 0 bytes
+Download successful: PUT 1065./workload/large.txt bytes
+
+GET medium.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 151940 bytes
+GET medium.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+GET large_longlines.txt
+Download successful: 1065 bytes
+GET small.txt
+Response: OK 30530
+Response: OK 30530
+File size: 30530 bytes
+File size: 30530 bytes
+Response: OK 150030
+File size: 150030 bytes
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 30530 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 1065 bytes
+PUT ./workload/large.txt
+Upload successful: 151940 bytes
+GET medium.txt
+Download successful: 30530 bytes
+Upload successful: 151940 bytes
+GET small.txt
+PUT ./workload/medium.txt
+Download successful: 150030 bytes
+PUT ./workload/small.txt
+Response: OK 1065
+File size: 1065 bytes
+Response: OK 30530
+File size: 30530 bytes
+Download successful: 1065 bytes
+PUT ./workload/large.txt
+Upload successful: 30530 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 30530 bytes
+PUT ./workload/large.txt
+Upload successful: 150030 bytes
+GET small.txt
+Upload successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 30530 bytes
+GET large_longlines.txt
+Upload successful: 1065 bytes
+PUT ./workload/medium.txt
+Response: OK 1065
+File size: 1065 bytes
+Error: failed to receive file
+GET large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Upload successful: 150030 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 150030 bytes
+PUT ./workload/large_longlines.txt
+Upload successful: 151940 bytes
+PUT ./workload/medium.txt
+Response: OK 131072
+File size: 131072 bytes
+Upload successful: 151940 bytes
+GET medium.txt
+Upload successful: 150030 bytes
+GET large_longlines.txt
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+GET medium.txt
+Response: OK 150030
+File size: 150030 bytes
+Upload successful: 150030 bytes
+GET large.txt
+Response: OK 4096
+File size: 4096 bytes
+Download successful: 4096 bytes
+GET large_longlines.txt
+Response: OK 151940
+File size: 151940 bytes
+Download successful: 131072 bytes
+GET small.txt
+Response: OK 150030
+File size: 150030 bytes
+Response: OK 1065
+File size: 1065 bytes
+Download successful: Upload successful: 1065 bytes
+150030 bytes
+PUT ./workload/medium.txt
+GET large.txt
+Response: OK 151940
+File size: 151940 bytes
+Upload successful: 30530 bytes
+Upload successful: 30530 bytes
+GET medium.txt
+GET medium.txt
+Response: OK 30530
+File size: 30530 bytes
+Response: OK 30530
+File size: 30530 bytes
+Download successful: 30530 bytes
+PUT ./workload/medium.txt
+Upload successful: 30530 bytes
+GET small.txt
+Response: OK 1065
+File size: 1065 bytes
+Download successful: 1065 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 150030 bytes
+GET large.txt
+Download successful: 150030 bytes
+PUT ./workload/large.txt
+Download successful: 30530 bytes
+PUT ./workload/large_longlines.txt
+Response: OK 151940
+File size: 151940 bytes
+Download successful: 151940 bytes
+PUT ./workload/large_longlines.txt
+Download successful: 151940 bytes
+PUT ./workload/medium.txt
+Upload successful: 30530 bytes
+PUT ./workload/medium.txt
+Upload successful: 150030 bytes
+GET large_longlines.txt
+Response: OK 150030
+File size: 150030 bytes
+Upload successful: 150030 bytes
+Upload successful: 151940 bytes
+Download successful: 151940 bytes
+Upload successful: 150030 bytes
+Download successful: 150030 bytes
+Upload successful: 30530 bytes
+Upload successful: 30530 bytes
+Upload successful: 30530 bytes
+load: 1000 requests completed (8 threads)
